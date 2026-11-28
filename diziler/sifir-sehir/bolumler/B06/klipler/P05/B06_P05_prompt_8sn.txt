@@ -3,7 +3,7 @@ Clip name (for the file only, never shown or spoken): B06_P05
 
 Stylized 3D animated look, single continuous shot. Camera is locked off for the whole shot: no pan, no zoom, no cut. Duration 8 seconds.
 
-Start exactly from the first frame: two-shot in front of an old stone wall with a vine, grapes, blue shutters and a blue door, golden late-afternoon light. On the left a young man with light-brown wavy hair in a bright orange hooded windbreaker and cream cargo trousers (Kaan) holding a black phone gimbal in his RIGHT hand crouches in front of the stool with pleading eyes. On the right a thin old man with grey hair and a grey moustache in a faded blue work jacket (Naci) sits on a wooden stool with a small tea glass in his RIGHT hand.
+Start exactly from the first frame: two-shot in front of an old stone wall with a vine, grapes, blue shutters and a blue door, golden late-afternoon light. On the left a young man with light-brown wavy hair in a bright orange hooded windbreaker and cream cargo trousers (Kaan) holding a black phone gimbal in his RIGHT hand crouches in front of the stool with pleading eyes. On the right a thin old man with grey hair and a grey moustache in a faded blue work jacket (Naci) sits on a wooden stool, eyes closed, sipping from a small tea glass in his RIGHT hand.
 
 SPEAKER ORDER (exactly two lines, in this order):
 Line 1 - Kaan, the young man crouching: "Amca, bir milyon kişi seni görecek!"
@@ -21,7 +21,7 @@ Voices (the same in every clip of this series):
 Every character speaks ONLY Turkish, with a natural Istanbul accent and the lively delivery of actors in a family animated comedy. No English.
 
 Performance, second by second:
-0-0.4 s: Kaan turns the phone toward Naci.
+0-0.4 s: Naci lowers the glass from his lips and opens his eyes. Kaan turns the phone toward Naci.
 0.4-2.8 s: KAAN says in Turkish, sweet and pleading, eyes wide, stressing "bir milyon": "Amca, bir milyon kişi seni görecek!" Naci's mouth is closed.
 2.8-3.6 s: A beat. Naci slowly turns his eyes to the phone.
 3.6-5.6 s: NACI says in Turkish, slow and dry, with quiet dignity: "Bir milyon kişi beni görmesin." Kaan's mouth is closed.
